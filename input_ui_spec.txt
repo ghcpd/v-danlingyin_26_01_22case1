@@ -1,0 +1,42 @@
+App Name: Smart Home Control Dashboard
+
+Sections:
+1. Home Overview
+2. Room Control
+3. Device Settings
+
+Entities:
+- Room:
+  - id
+  - name
+- Device:
+  - id
+  - name
+  - type (Light, Thermostat, Camera)
+  - status (On/Off)
+  - value (brightness or temperature)
+
+Features:
+- Home Overview:
+  - List all rooms
+  - Display count of active devices per room
+
+- Room Control:
+  - Select a room
+  - List all devices in that room
+  - Toggle device on/off
+  - Adjust device value (slider)
+
+- Device Settings:
+  - View device details
+  - Rename device
+  - Reset device to default state
+
+Behavior:
+- State changes reflect immediately across all sections
+- Device status affects room overview counts
+
+Constraints:
+- No persistence
+- No authentication
+- No real-time backend
