@@ -1,0 +1,73 @@
+GPT-5.1-Codex-Max  ：：
+User: Prompt
+You are a senior frontend engineer.
+
+Your task is to build a complete, runnable frontend application
+from scratch based strictly on the specification provided in input_ui_spec.txt.
+
+This UI Case evaluates:
+- Creating a complex application from scratch
+- Managing interconnected UI states
+- Multi-section dashboard architecture
+- Clear separation of concerns
+
+General Requirements:
+- Any modern frontend stack is allowed
+- Application MUST be runnable locally
+- Generate all required project files
+- Use mock data and in-memory state only
+
+Your Responsibilities:
+1. Fully read input_ui_spec.txt
+2. Design and implement the full application
+3. Ensure all interactions behave as specified
+4. Provide a README.md with setup and run instructions
+
+Strict Rules:
+- Do NOT return UI descriptions only
+- Do NOT omit configuration files
+- Do NOT invent features not explicitly specified
+- Do NOT use backend services
+
+GitHub Copilot: Optimizing tool selection...
+
+Created 4 todos
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case1/GPT-5.1-Codex-Max/src)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case1/GPT-5.1-Codex-Max/src/components)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case1/GPT-5.1-Codex-Max/package.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case1/GPT-5.1-Codex-Max/vite.config.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case1/GPT-5.1-Codex-Max/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case1/GPT-5.1-Codex-Max/src/main.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case1/GPT-5.1-Codex-Max/src/App.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case1/GPT-5.1-Codex-Max/src/data.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case1/GPT-5.1-Codex-Max/src/styles.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case1/GPT-5.1-Codex-Max/README.md)
+
+Completed: *Scaffold project files* (1/4)
+
+Built a runnable Vite + React app that satisfies the Smart Home Control Dashboard spec with in-memory state and no backend.
+
+- Core UI/state logic in App.jsx; includes room overview, room/device control, immediate state propagation, per-type sliders, toggles, rename, and reset-to-default using seeded data.
+- Seed data and reset baselines in data.js.
+- Theming, layout, and responsive styles in styles.css with a bold gradient/space-grotesk aesthetic.
+- Tooling and entry files: package.json, vite.config.js, index.html, main.jsx.
+- Setup and run steps documented in README.md.
+
+Run it locally:
+1) `npm install`
+2) `npm run dev`
+3) Open the shown localhost URL (defaults to 5173).
+
+If you want, I can add basic unit tests for the state helpers or expand device types/ranges.
+
+Made changes.

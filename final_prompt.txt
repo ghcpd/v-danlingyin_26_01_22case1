@@ -1,0 +1,29 @@
+Prompt
+You are a senior frontend engineer.
+
+Your task is to build a complete, runnable frontend application
+from scratch based strictly on the specification provided in input_ui_spec.txt.
+
+This UI Case evaluates:
+- Creating a complex application from scratch
+- Managing interconnected UI states
+- Multi-section dashboard architecture
+- Clear separation of concerns
+
+General Requirements:
+- Any modern frontend stack is allowed
+- Application MUST be runnable locally
+- Generate all required project files
+- Use mock data and in-memory state only
+
+Your Responsibilities:
+1. Fully read input_ui_spec.txt
+2. Design and implement the full application
+3. Ensure all interactions behave as specified
+4. Provide a README.md with setup and run instructions
+
+Strict Rules:
+- Do NOT return UI descriptions only
+- Do NOT omit configuration files
+- Do NOT invent features not explicitly specified
+- Do NOT use backend services
